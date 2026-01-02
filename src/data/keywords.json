@@ -1,0 +1,341 @@
+{
+  "version": "1.0",
+  "keywords": [
+    {
+      "id": "kw_order_001",
+      "text": "下單",
+      "category": "訂單預約",
+      "difficulty": 1,
+      "sourceHint": "訂單相關流程"
+    },
+    {
+      "id": "kw_order_002",
+      "text": "訂單",
+      "category": "訂單預約",
+      "difficulty": 1,
+      "sourceHint": "訂單查詢"
+    },
+    {
+      "id": "kw_order_003",
+      "text": "首次訂單",
+      "category": "訂單預約",
+      "difficulty": 2,
+      "sourceHint": "首次訂單優惠"
+    },
+    {
+      "id": "kw_order_004",
+      "text": "查詢過往訂單",
+      "category": "訂單預約",
+      "difficulty": 3,
+      "sourceHint": "如何查詢過往訂單"
+    },
+    {
+      "id": "kw_order_005",
+      "text": "配對完畢",
+      "category": "訂單預約",
+      "difficulty": 2,
+      "sourceHint": "訂單配對狀態"
+    },
+    {
+      "id": "kw_order_006",
+      "text": "取消規定",
+      "category": "訂單預約",
+      "difficulty": 2,
+      "sourceHint": "取消訂單相關規定"
+    },
+    {
+      "id": "kw_order_007",
+      "text": "取消訂單收費",
+      "category": "訂單預約",
+      "difficulty": 3,
+      "sourceHint": "取消訂單收費標準"
+    },
+    {
+      "id": "kw_order_008",
+      "text": "訂單額滿",
+      "category": "訂單預約",
+      "difficulty": 2,
+      "sourceHint": "訂單額滿處理"
+    },
+    {
+      "id": "kw_order_009",
+      "text": "候補",
+      "category": "訂單預約",
+      "difficulty": 1,
+      "sourceHint": "候補機制說明"
+    },
+    {
+      "id": "kw_order_010",
+      "text": "候補釋出",
+      "category": "訂單預約",
+      "difficulty": 2,
+      "sourceHint": "候補釋出通知"
+    },
+    {
+      "id": "kw_booking_001",
+      "text": "首次預約",
+      "category": "訂單預約",
+      "difficulty": 2,
+      "sourceHint": "首次預約流程"
+    },
+    {
+      "id": "kw_booking_002",
+      "text": "預約平台連結",
+      "category": "訂單預約",
+      "difficulty": 3,
+      "sourceHint": "預約平台網址"
+    },
+    {
+      "id": "kw_service_001",
+      "text": "現場",
+      "category": "服務流程",
+      "difficulty": 1,
+      "sourceHint": "現場服務"
+    },
+    {
+      "id": "kw_service_002",
+      "text": "溝通",
+      "category": "服務流程",
+      "difficulty": 1,
+      "sourceHint": "服務溝通"
+    },
+    {
+      "id": "kw_service_003",
+      "text": "服務流程",
+      "category": "服務流程",
+      "difficulty": 2,
+      "sourceHint": "完整服務流程"
+    },
+    {
+      "id": "kw_service_004",
+      "text": "工具準備",
+      "category": "服務流程",
+      "difficulty": 2,
+      "sourceHint": "服務工具準備"
+    },
+    {
+      "id": "kw_price_001",
+      "text": "清潔漲價格說明",
+      "category": "價格方案",
+      "difficulty": 3,
+      "sourceHint": "清潔服務價格說明"
+    },
+    {
+      "id": "kw_price_002",
+      "text": "等級差異",
+      "category": "價格方案",
+      "difficulty": 2,
+      "sourceHint": "服務等級差異"
+    },
+    {
+      "id": "kw_price_003",
+      "text": "綁約",
+      "category": "價格方案",
+      "difficulty": 1,
+      "sourceHint": "綁約方案"
+    },
+    {
+      "id": "kw_price_004",
+      "text": "定期清潔",
+      "category": "價格方案",
+      "difficulty": 2,
+      "sourceHint": "定期清潔方案"
+    },
+    {
+      "id": "kw_price_005",
+      "text": "平台費",
+      "category": "價格方案",
+      "difficulty": 1,
+      "sourceHint": "平台服務費"
+    },
+    {
+      "id": "kw_price_006",
+      "text": "月結方式",
+      "category": "價格方案",
+      "difficulty": 2,
+      "sourceHint": "月結付款方式"
+    },
+    {
+      "id": "kw_price_007",
+      "text": "公司行號",
+      "category": "價格方案",
+      "difficulty": 2,
+      "sourceHint": "公司行號服務"
+    },
+    {
+      "id": "kw_invoice_001",
+      "text": "開發票",
+      "category": "發票收款",
+      "difficulty": 1,
+      "sourceHint": "開立發票"
+    },
+    {
+      "id": "kw_invoice_002",
+      "text": "發票",
+      "category": "發票收款",
+      "difficulty": 1,
+      "sourceHint": "發票相關"
+    },
+    {
+      "id": "kw_invoice_003",
+      "text": "開發票相關流程",
+      "category": "發票收款",
+      "difficulty": 3,
+      "sourceHint": "開發票完整流程"
+    },
+    {
+      "id": "kw_payment_001",
+      "text": "收款確認",
+      "category": "發票收款",
+      "difficulty": 2,
+      "sourceHint": "收款確認方式"
+    },
+    {
+      "id": "kw_payment_002",
+      "text": "轉帳",
+      "category": "發票收款",
+      "difficulty": 1,
+      "sourceHint": "轉帳付款"
+    },
+    {
+      "id": "kw_payment_003",
+      "text": "收據資料",
+      "category": "發票收款",
+      "difficulty": 2,
+      "sourceHint": "收據相關資料"
+    },
+    {
+      "id": "kw_payment_004",
+      "text": "匯款帳號",
+      "category": "發票收款",
+      "difficulty": 2,
+      "sourceHint": "公司匯款帳號"
+    },
+    {
+      "id": "kw_area_001",
+      "text": "服務縣市",
+      "category": "服務範圍",
+      "difficulty": 2,
+      "sourceHint": "服務涵蓋縣市"
+    },
+    {
+      "id": "kw_area_002",
+      "text": "地區未服務",
+      "category": "服務範圍",
+      "difficulty": 2,
+      "sourceHint": "未服務地區說明"
+    },
+    {
+      "id": "kw_area_003",
+      "text": "外縣市預約",
+      "category": "服務範圍",
+      "difficulty": 2,
+      "sourceHint": "外縣市預約方式"
+    },
+    {
+      "id": "kw_special_001",
+      "text": "裝潢後",
+      "category": "特殊清潔",
+      "difficulty": 1,
+      "sourceHint": "裝潢後清潔"
+    },
+    {
+      "id": "kw_special_002",
+      "text": "裝修後",
+      "category": "特殊清潔",
+      "difficulty": 1,
+      "sourceHint": "裝修後清潔"
+    },
+    {
+      "id": "kw_special_003",
+      "text": "特殊清潔",
+      "category": "特殊清潔",
+      "difficulty": 2,
+      "sourceHint": "特殊清潔服務"
+    },
+    {
+      "id": "kw_special_004",
+      "text": "裝潢細清",
+      "category": "特殊清潔",
+      "difficulty": 2,
+      "sourceHint": "裝潢細部清潔"
+    },
+    {
+      "id": "kw_special_005",
+      "text": "洗冷氣",
+      "category": "特殊清潔",
+      "difficulty": 1,
+      "sourceHint": "冷氣清洗服務"
+    },
+    {
+      "id": "kw_item_001",
+      "text": "洗衣機",
+      "category": "清潔品項",
+      "difficulty": 1,
+      "sourceHint": "洗衣機清潔"
+    },
+    {
+      "id": "kw_item_002",
+      "text": "冷氣",
+      "category": "清潔品項",
+      "difficulty": 1,
+      "sourceHint": "冷氣清潔"
+    },
+    {
+      "id": "kw_item_003",
+      "text": "水塔清潔",
+      "category": "清潔品項",
+      "difficulty": 2,
+      "sourceHint": "水塔清潔服務"
+    },
+    {
+      "id": "kw_other_001",
+      "text": "搬家",
+      "category": "其他服務",
+      "difficulty": 1,
+      "sourceHint": "搬家服務"
+    },
+    {
+      "id": "kw_other_002",
+      "text": "垃圾清運",
+      "category": "其他服務",
+      "difficulty": 2,
+      "sourceHint": "垃圾清運服務"
+    },
+    {
+      "id": "kw_other_003",
+      "text": "收納整理",
+      "category": "其他服務",
+      "difficulty": 2,
+      "sourceHint": "收納整理服務"
+    },
+    {
+      "id": "kw_other_004",
+      "text": "收納整理價格",
+      "category": "其他服務",
+      "difficulty": 3,
+      "sourceHint": "收納整理服務價格"
+    },
+    {
+      "id": "kw_other_005",
+      "text": "大掃除",
+      "category": "其他服務",
+      "difficulty": 1,
+      "sourceHint": "大掃除服務"
+    },
+    {
+      "id": "kw_other_006",
+      "text": "颱風",
+      "category": "特殊情況",
+      "difficulty": 1,
+      "sourceHint": "颱風相關處理"
+    },
+    {
+      "id": "kw_other_007",
+      "text": "停班課",
+      "category": "特殊情況",
+      "difficulty": 1,
+      "sourceHint": "停班停課處理"
+    }
+  ]
+}
